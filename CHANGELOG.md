@@ -1,3 +1,7 @@
+## v1.45.0 - 2026-11-29
+### Features
+- cc99528 feat: add backup retention policy support ([#79](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-mysql/pull/79))
+
 ## v1.44.0 - 2026-11-18
 ### Miscellaneous
 - b6716f0 ci: run semver job only on push to main ([#78](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-mysql/pull/78))
